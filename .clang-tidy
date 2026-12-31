@@ -1,0 +1,15 @@
+Checks: >
+  bugprone-*,
+  -bugprone-easily-swappable-parameters,
+  clang-analyzer-*,
+  cppcoreguidelines-init-variables,
+  cppcoreguidelines-owning-memory,
+  cppcoreguidelines-special-member-functions,
+  modernize-*,
+  -modernize-use-trailing-return-type,
+  performance-*,
+  readability-braces-around-statements,
+  readability-container-size-empty,
+  readability-else-after-return
+WarningsAsErrors: '*'
+HeaderFilterRegex: '(include/sudoku|src)/.*'

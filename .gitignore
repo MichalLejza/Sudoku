@@ -1,0 +1,8 @@
+# Build trees
+/build/
+cmake-build-*/
+
+# Per-developer settings
+.idea/
+CMakeUserPresets.json
+compile_commands.json
